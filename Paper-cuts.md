@@ -9,6 +9,7 @@ Click events are still passed through when components are declared as disabled (
 # Elements
 
 - The **button** doesn't handle icons well (see Elements/Button story)
+- The **progress bar** element should switch to "indeterminate" mode (as per the docs) when value is undefined, but it doesn't
 
 # Form elements
 
